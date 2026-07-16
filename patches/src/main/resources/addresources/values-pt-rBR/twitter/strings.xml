@@ -234,6 +234,7 @@
     <string name="piko_pref_patch_info">Informações do patch</string>
     <string name="piko_pref_version_info">Informações da versão</string>
     <string name="piko_changelogs_title">Registro de alterações</string>
+    <string name="piko_debug">Debug do Piko</string>
     <string name="piko_pref_patches">Patches</string>
     <string name="piko_pref_included">Incluído</string>
     <string name="piko_pref_excluded">Excluído</string>

@@ -134,6 +134,10 @@
     <string name="piko_media_exists">Медиа уже существует</string>
     <string name="piko_download_failed_media">Ошибка скачивания: </string>
     <string name="piko_download_set_path_success">Папка для скачиваний обновлена!</string>
+    <string name="piko_download_set_path_failed">Не удалось сохранить папку загрузок</string>
+    <string name="piko_download_choose_folder">Выберите папку для загрузки, чтобы продолжить</string>
+    <string name="piko_download_choose_folder_failed">Не удалось открыть выбор папки</string>
+    <string name="piko_download_grant_permission">Выберите папку для загрузки, чтобы продолжить</string>
     <string name="piko_download_with_external_downloader">Скачивать с помощью внешнего загрузчика</string>
     <string name="piko_external_downloader_package_name">Имя пакета внешнего загрузчика</string>
     <string name="piko_external_downloader_package_name_not_found">Имя пакета внешнего загрузчика не найдено</string>

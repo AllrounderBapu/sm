@@ -133,7 +133,13 @@ Not: Temiz bir kurulumda, 'İpucu' animasyonu gözükebilir ancak birkaç saniye
     <string name="piko_downloaded_media">İndirildi: </string>
     <string name="piko_media_exists">Bu medya zaten mevcut</string>
     <string name="piko_download_failed_media">İndirme başarısız: </string>
+    <string name="piko_download_set_path">İndirme klasörünü seçin</string>
     <string name="piko_download_set_path_success">İndirme klasörü güncellendi!</string>
+    <string name="piko_download_set_path_failed">İndirme klasörü kaydedilemedi</string>
+    <string name="piko_download_choose_folder">Devam etmek için bir indirme klasörü seçin</string>
+    <string name="piko_download_choose_folder_failed">Klasör seçici açılamadı</string>
+    <string name="piko_download_grant_permission">Devam etmek için bir indirme klasörü seçin</string>
+    <string name="piko_download_grant_permission_failed">Klasör seçici açılamadı</string>
     <string name="piko_download_with_external_downloader">Harici indirici ile indir</string>
     <string name="piko_external_downloader_package_name">Harici indirici paket adı</string>
     <string name="piko_external_downloader_package_name_not_found">Harici indirici paket adı bulunamadı</string>
@@ -202,7 +208,7 @@ Not: Temiz bir kurulumda, 'İpucu' animasyonu gözükebilir ancak birkaç saniye
     <string name="piko_no_internet">Lütfen internete bağlanın</string>
     <string name="piko_tap_here">Buraya dokunun !!</string>
     <!-- Action Bar Section -->
-    <string name="piko_category_action_bar">Eylem çubuğu özelleştirmeleri</string>
+    <string name="piko_category_action_bar">Araç Çubuğu Ayarları</string>
     <string name="piko_action_bar_main_feed">Ana akış eylem çubuğu simgeleri</string>
     <string name="piko_action_bar_user_profile">Profil sayfası eylem çubuğu simgeleri</string>
     <string name="piko_action_bar_chat">Sohbet eylem çubuğu simgeleri</string>
@@ -214,4 +220,18 @@ Not: Temiz bir kurulumda, 'İpucu' animasyonu gözükebilir ancak birkaç saniye
     <string name="piko_settings_on_action_bar">Piko ayarları eylem çubuğunda</string>
     <string name="piko_settings_on_action_bar_desc">Piko ayarları butonunu ana akış eylem çubuğuna taşı</string>
     <!-- Story filters -->
+    <string name="piko_category_filter_content">İçeriği filtrele</string>
+    <string name="piko_filter_story">Hikaye filtrele</string>
+    <string name="piko_filter_story_types_to_hide">Gizlenecek hikaye türleri</string>
+    <string name="piko_reel_type_ads_reel">Reklam Reels\'ları</string>
+    <string name="piko_reel_type_ar_effect_preview">AR efekti önizlemesi</string>
+    <string name="piko_reel_type_archive_day_media_reel">Günlük medya arşiv Reels\'ları</string>
+    <string name="piko_reel_type_archive_day_reel">Günlük arşiv Reels\'ları</string>
+    <string name="piko_reel_type_archive_friend_reel">Arkadaş arşiv Reels\'ları</string>
+    <string name="piko_reel_type_archive_map_reel">Harita arşiv Reels\'ları</string>
+    <string name="piko_reel_type_election_reel">Seçim makarası</string>
+    <string name="piko_reel_type_subscription_shoutout_mention">Abonelik duyurusu</string>
+    <string name="piko_reel_type_suggested_user">Önerilen kullanıcı</string>
+    <string name="piko_reel_type_third_party_app_story">Üçüncü taraf uygulama hikayesi</string>
+    <string name="piko_filter_story_maximum_item_count_desc">x\'ten fazla öğe içeren hikayeler gizlenecektir (varsayılan 9999).</string>
 </resources>
