@@ -25,7 +25,7 @@ object Constants {
                         version = "439.0.0.0.74",
                         versionCodes =
                             mapOf(
-                                ARM64_V8A to 384109456,
+                                ARM64_V8A to 384506337,
                             ),
                     ),
                 ),
